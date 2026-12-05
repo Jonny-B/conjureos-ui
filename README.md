@@ -19,6 +19,10 @@ For a denser, no-frills component reference once you already know the system, [`
 
 [MODERN_WHIMSY.md](MODERN_WHIMSY.md) is the canonical reference for the visual language: the theming contract, all nine palettes with their values, the full token reference, common mistakes (read this if something looks subtly wrong and you cannot tell why), every component with its markup, surface idioms, voice, and known drift. The final `## For agents` section is inline-imported by the ConjureOS Dev agent's system prompt, so edits to that section flow straight into AI-generated apps.
 
+## Building with an AI
+
+[`docs/STYLING.md`](docs/STYLING.md) is a short guide (under 200 lines) to using these tokens and classes correctly: palettes, light and dark, components and the rules. It ships in the package, so `node_modules/@conjureos/ui/docs/STYLING.md` always matches the installed version, and `conj-pack init` projects point their `AGENTS.md` and `CLAUDE.md` at it.
+
 ## Install
 
 There are two consumption paths depending on where your app lives.

@@ -6,6 +6,7 @@
   "files": [
     "dist",
     "src",
+    "docs",
     "README.md",
     "MODERN_WHIMSY.md",
     "CHANGELOG.md",
@@ -14,7 +15,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "node scripts/build.mjs --watch",
-    "test": "node scripts/build.mjs && node scripts/theme.test.mjs && node scripts/tokens-resolution.test.mjs && node scripts/ui-css.test.mjs",
+    "test": "node scripts/build.mjs && node scripts/theme.test.mjs && node scripts/tokens-resolution.test.mjs && node scripts/ui-css.test.mjs && node scripts/docs.test.mjs",
     "prepublishOnly": "node scripts/build.mjs"
   },
   "keywords": [
