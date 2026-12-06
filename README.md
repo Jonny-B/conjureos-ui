@@ -7,7 +7,7 @@ This is the design library AI-generated ConjureOS apps consume so they visually 
 [![npm](https://img.shields.io/npm/v/@conjureos/ui.svg)](https://www.npmjs.com/package/@conjureos/ui)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**Published versions.** npm's `latest` is `1.0.3` (checked 2026-10-29 with `npm view`). This README describes the source at `1.1.3`. `1.1.0` to `1.1.3` (`theme.js` `lock` and the boot-time read in 1.1.0, the Open O docs in 1.1.2, six bug fixes in 1.1.3) are merged to `main` but **not on npm yet**: CI's npm token is refused, so a release is a manual `npm publish` (ConjureOS `NPM_PACKAGES.md`). ConjureOS and its app host are still on `1.0.3`, so the `/_conjureos/ui/` files they serve have none of that until they take the new release.
+**Published versions.** npm's `latest` is `1.1.3` (checked 2026-12-06 with `npm view`). This README describes the source at `1.2.0`, which adds `docs/STYLING.md` and is **not on npm yet**: a release is a manual `npm publish` (ConjureOS `NPM_PACKAGES.md`).
 
 ## See it live
 
