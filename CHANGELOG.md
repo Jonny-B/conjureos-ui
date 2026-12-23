@@ -2,6 +2,16 @@
 
 All notable changes to `@conjureos/ui` are documented here. The format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.2.0 (2026-12-06)
+
+Ships a styling guide for people and their AI. [ConjureOS#1295](https://github.com/Jonny-B/ConjureOS/issues/1295)
+
+Not on npm yet: npm's `latest` is 1.1.3 (checked 2026-12-06). It goes out on the owner's manual `npm publish`, with `@conjureos/pack` 0.7.0, before ConjureOS 0.202.0 reaches prod (its exports point projects at this guide).
+
+### Added
+
+- `docs/STYLING.md` (in the package's `files`): tokens, palettes, light and dark, components and the rules, under 200 lines so an AI reads all of it. Exported ConjureOS projects and `conj-pack init` point `AGENTS.md` and `CLAUDE.md` at it, and `npm update` keeps it current. `scripts/docs.test.mjs` checks that every token and class it names exists.
+
 ## 1.1.3 (2026-10-28)
 
 Bug fixes only, from the 2026-10-28 bug-finding swarm. No token or class is renamed or added. [#7](https://github.com/Jonny-B/conjureos-ui/issues/7)
